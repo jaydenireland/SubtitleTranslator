@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Subtitle Translator",
+  "version": "0.1.0",
+  "description": "Automatically translate video subtitles using Chrome's built-in on-device Translator API.",
+  "minimum_chrome_version": "138",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/injected.js",
+        "src/translator.js",
+        "src/parsers/vtt.js",
+        "src/parsers/srt.js",
+        "src/parsers/ttml.js",
+        "src/parsers/detect.js"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "Subtitle Translator"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
