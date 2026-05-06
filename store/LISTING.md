@@ -35,13 +35,13 @@ KEY FEATURES
 • 100% on-device — no servers, no analytics, no account, no data collection
 
 PRIVACY
-This extension makes zero network requests of its own. All translation happens locally using Chrome's bundled Gemini Nano model. We don't collect, store, or transmit any data. Full policy: <link to PRIVACY.md>
+This extension makes zero network requests of its own. All translation happens locally using Chrome's bundled Gemini Nano model. We don't collect, store, or transmit any data. Full policy: [https://github.com/jaydenireland/SubtitleTranslator/blob/main/PRIVACY.md](https://github.com/jaydenireland/SubtitleTranslator/blob/main/PRIVACY.md)
 
 REQUIREMENTS
 Chrome 138 or newer with the Translator API available. Check chrome://on-device-internals to confirm the translation model is ready. The first translation per language pair triggers a one-time on-device model download.
 
 OPEN SOURCE
-Every line of code is on GitHub: <link to repo>
+Every line of code is on GitHub: [https://github.com/jaydenireland/SubtitleTranslator](https://github.com/jaydenireland/SubtitleTranslator)
 
 SUPPORTED FORMATS
 • WebVTT (.vtt)
